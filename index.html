@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlgoLab - Structures de données & Algorithmique avancée</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+  <div id="app-shell">
+    <aside id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">AL</div>
+        <div class="brand-text">
+          <strong>AlgoLab</strong>
+          <span>Structures de données</span>
+        </div>
+      </div>
+
+      <nav id="main-nav">
+        <a href="#/home" data-nav="home"><span class="nav-ico">⌂</span> Accueil</a>
+        <a href="#/cours" data-nav="cours"><span class="nav-ico">▤</span> Le cours</a>
+        <a href="#/epreuves" data-nav="epreuves"><span class="nav-ico">✎</span> Les épreuves</a>
+        <a href="#/quiz" data-nav="quiz"><span class="nav-ico">?</span> Quiz</a>
+        <a href="#/code" data-nav="code"><span class="nav-ico">{ }</span> Code</a>
+      </nav>
+
+      <div class="side-progress">
+        <div class="side-progress-head">
+          <span>Niveau</span>
+          <span id="side-level">1</span>
+        </div>
+        <div class="bar"><div id="side-xp-bar" class="bar-fill"></div></div>
+        <small id="side-xp-text">0 XP</small>
+      </div>
+
+      <div class="side-foot">
+        <button id="theme-toggle" class="ghost-btn" title="Changer de thème">
+          <span id="theme-icon">◐</span> Thème
+        </button>
+        <button id="reset-progress" class="ghost-btn danger" title="Réinitialiser la progression">
+          ⟲ Réinitialiser
+        </button>
+      </div>
+    </aside>
+
+    <div id="content-area">
+      <header id="topbar">
+        <button id="menu-toggle" aria-label="Menu">≡</button>
+        <div id="breadcrumb">Accueil</div>
+        <div id="xp-badge" class="xp-badge">0 XP</div>
+      </header>
+      <main id="app"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/code-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Documents sources du cours (non publiés sur le site)
+*.pdf
+*.docx
+*.doc
+
+# Divers
+_Données*
+.DS_Store
+Thumbs.db
